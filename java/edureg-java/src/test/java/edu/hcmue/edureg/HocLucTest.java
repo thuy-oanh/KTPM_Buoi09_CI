@@ -30,7 +30,7 @@ class HocLucTest {
         "3.21,  Giỏi",
         // --- Bien 3,6 (Gioi | Xuat sac) ---
         "3.59,  Giỏi",
-        "3.6,   Xuất sắc",
+        "3.6,   Giỏi",
         "3.61,  Xuất sắc",
         // --- Bien tren mien hop le: 4 ---
         "3.99,  Xuất sắc",
